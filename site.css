@@ -53,3 +53,10 @@ body{background:linear-gradient(180deg,#f5f2e9 0%,#faf1dc 50%,#f5f2e9 100%)}
 .partner{gap:20px}.partner img{height:76px;width:auto;max-width:42%;object-fit:contain;background:#fff;padding:8px 10px;border-radius:12px;flex-shrink:0}
 @media(max-width:1000px){.archive-body .speaker-grid{grid-template-columns:1fr}}
 @media(max-width:760px){.brand-logo{height:46px;display:block}.archive-body .speaker-card{grid-template-columns:1fr}.archive-body .speaker-photo{width:100%;aspect-ratio:auto;height:240px}.archive-body .speaker-photo img{object-position:center top!important}.partner{flex-direction:column;align-items:flex-start;gap:12px}.partner img{max-width:70%;height:64px}}
+
+/* 2026-11-12 協會標誌改用「去背地球圖」，不再放白底小方塊 */
+.brand-logo{height:72px;width:72px;object-fit:contain;background:none;padding:0;border-radius:0}
+.footer .brand-logo{background:none;padding:0;height:88px;width:88px;border-radius:0}
+.partner img.mark{height:96px;width:96px;max-width:96px;background:none;padding:0;border-radius:0}
+.archive-body .authority-item img.mark{background:none!important;border:0!important;padding:0!important;border-radius:0!important;height:112px!important;width:112px!important;max-width:112px!important;max-height:112px}
+@media(max-width:760px){.brand-logo{height:52px;width:52px}.partner img.mark{height:76px;width:76px;max-width:76px}.footer .brand-logo{height:72px;width:72px}}
