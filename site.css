@@ -60,3 +60,21 @@ body{background:linear-gradient(180deg,#f5f2e9 0%,#faf1dc 50%,#f5f2e9 100%)}
 .partner img.mark{height:96px;width:96px;max-width:96px;background:none;padding:0;border-radius:0}
 .archive-body .authority-item img.mark{background:none!important;border:0!important;padding:0!important;border-radius:0!important;height:112px!important;width:112px!important;max-width:112px!important;max-height:112px}
 @media(max-width:760px){.brand-logo{height:52px;width:52px}.partner img.mark{height:76px;width:76px;max-width:76px}.footer .brand-logo{height:72px;width:72px}}
+/* 演講者詳細介紹 v2：照片頭＋簡介＋可展開的全寬學經歷（取代左右窄欄） */
+.archive-body .bio-card.bio-v2{display:block;padding:30px 34px;margin-bottom:26px;border:1px solid var(--border);border-radius:22px;background:linear-gradient(180deg,#fffdf8,#f8f2e3);box-shadow:0 10px 26px rgba(18,59,53,.08)}
+.archive-body .bio-v2 .bio-head{display:flex;align-items:center;gap:22px}
+.archive-body .bio-v2 .bio-head img{width:96px;height:116px;object-fit:cover;object-position:center top;border-radius:16px;border:1px solid rgba(18,59,53,.12);flex-shrink:0}
+.archive-body .bio-v2 .bio-head h3{font-size:30px;line-height:1.4}
+.archive-body .bio-v2 .bio-role{margin-top:6px;color:var(--muted);font-size:20px;max-width:none}
+.archive-body .bio-v2 .bio-intro{margin-top:22px;max-width:none}
+.archive-body .bio-v2 .bio-more{margin-top:22px;border-top:1px solid var(--border);padding-top:6px}
+.archive-body .bio-v2 .bio-more>summary{display:inline-flex;align-items:center;gap:12px;min-height:48px;margin-top:12px;padding:8px 22px;border:1px solid var(--forest);border-radius:999px;color:var(--forest);font-size:20px}
+.archive-body .bio-v2 .bio-more[open]>summary{background:var(--forest);color:var(--light)}
+.archive-body .bio-v2 .bio-sections{margin-top:20px}
+.archive-body .bio-v2 .bio-section{display:grid;grid-template-columns:150px 1fr;gap:10px 32px;margin:0;padding:22px 0;border-top:1px solid var(--border)}
+.archive-body .bio-v2 .bio-section:first-child{border-top:0}
+.archive-body .bio-v2 .bio-section h4{font-size:22px;color:var(--forest)}
+.archive-body .bio-v2 .bio-list{margin:0;padding-left:22px;columns:2;column-gap:44px}
+.archive-body .bio-v2 .bio-list li{break-inside:avoid;margin-bottom:8px;line-height:1.7}
+@media(max-width:1000px){.archive-body .bio-v2 .bio-section{grid-template-columns:1fr}}
+@media(max-width:760px){.archive-body .bio-card.bio-v2{padding:22px 20px}.archive-body .bio-v2 .bio-head{align-items:flex-start;gap:16px}.archive-body .bio-v2 .bio-head img{width:76px;height:92px}.archive-body .bio-v2 .bio-head h3{font-size:25px}.archive-body .bio-v2 .bio-list{columns:1}}
