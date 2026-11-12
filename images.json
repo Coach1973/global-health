@@ -1,0 +1,24 @@
+[
+  {
+    "id": "IMG-001",
+    "file": "IMG-001.webp",
+    "section": "首頁主視覺",
+    "type": "概念",
+    "ratio": "16:9",
+    "ref": "無",
+    "prompt": "A conceptual photograph of a sunlit contemporary health education library with an open book on a warm ivory table, a softly out-of-focus garden beyond large windows, no identifiable people, quiet anticipation of lifelong learning. Wide horizontal composition with visual focus on the right and generous breathing room on the left. Dignified editorial photography for an international health education association, deep forest green and warm ivory palette, muted antique gold accents, soft natural daylight, authentic Taiwanese and international context, calm human warmth, restrained composition, realistic materials, sophisticated visual simplicity. Do not depict a specific real event, institution, doctor or official insignia. No text, no letters, no numbers, no labels, no watermark, no logo.",
+    "caption": "健康知識與終身學習的概念視覺，非實際活動紀錄。",
+    "alt": "健康教育與終身學習概念圖，非實際活動照片"
+  },
+  {
+    "id": "IMG-002",
+    "file": "IMG-002.webp",
+    "section": "首頁關注領域・橫向圖片區左圖",
+    "type": "概念",
+    "ratio": "4:3",
+    "ref": "無",
+    "prompt": "A quiet conceptual still life representing connections between brain health, music and daily wellbeing: a closed unbranded book, a small violin resting safely on an ivory linen surface, green leaves and soft window light in an elegant consultation reading room. Editorial horizontal composition, careful tactile detail, no identifiable people, no medical diagrams or formulas. Dignified editorial photography for an international health education association, deep forest green and warm ivory palette, muted antique gold accents, soft natural daylight, authentic Taiwanese and international context, calm human warmth, restrained composition, realistic materials, sophisticated visual simplicity. Do not depict a specific real event, institution, doctor or official insignia. No text, no letters, no numbers, no labels, no watermark, no logo.",
+    "caption": "腦健康、音樂與生活連結的概念視覺，非實際活動紀錄。",
+    "alt": "書籍、提琴與自然光構成的身心健康概念圖"
+  }
+]
